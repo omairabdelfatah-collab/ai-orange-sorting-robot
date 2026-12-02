@@ -3,7 +3,18 @@
 <p align="center">
   <strong>A ROS 2-Based Robotic System for Intelligent Orange Sorting</strong>
 </p>
+## 📑 Table of Contents
 
+- [Project Overview](#-project-overview)
+- [Project Objectives](#-project-objectives)
+- [Technologies & Tools](#-technologies--tools)
+- [My Role & Technical Contributions](#-my-role--technical-contributions)
+- [System Architecture](#-system-architecture)
+- [Robot Operation Sequence](#-robot-operation-sequence)
+- [Project Demo](#-project-demo)
+- [Team Collaboration](#-team-collaboration)
+- [Original Team Repository](#-original-team-repository)
+- [About Me](#-about-me)
 ## 📌 Project Overview
 
 The AI-Based Orange Sorting Robotic Arm is a collaborative graduation project developed by a team of 10 Mechatronics and Robotics Engineering students.
