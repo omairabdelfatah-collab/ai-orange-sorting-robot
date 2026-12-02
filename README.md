@@ -26,6 +26,15 @@ The following images illustrate the main stages of the robotic arm operation:
 | Placing Orange | Returning Home |
 |:---:|:---:|
 | ![Placing Orange](5_place_orange.jpg) | ![Returning Home](6_back_to_home.jpg) |
+
+## 🎥 Project Demo
+
+Watch the robotic arm performing the orange sorting process:
+
+[![Robot Arm Demo](https://img.youtube.com/vi/ujlwI9lmM6A/0.jpg)](https://www.youtube.com/watch?v=ujlwI9lmM6A)
+
+[Watch the full video on YouTube](https://www.youtube.com/watch?v=ujlwI9lmM6A)
+
 ## 🎯 Project Objectives
 
 - Design and develop a 4-DOF robotic arm.
