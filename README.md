@@ -11,7 +11,21 @@ The AI-Based Orange Sorting Robotic Arm is a collaborative graduation project de
 The project aims to develop an automated robotic system capable of identifying, picking, and sorting oranges using Artificial Intelligence, Computer Vision, and robotic manipulation.
 
 The system integrates mechanical design, electronics, software development, and robotic simulation into one integrated solution.
+## 📸 Robot Operation Sequence
 
+The following images illustrate the main stages of the robotic arm operation:
+
+| Home Position | Moving to Target |
+|:---:|:---:|
+| ![Home Position](1_home_position.jpg) | ![Moving to Target](2_moving_to_target.jpg) |
+
+| Gripping | Ripe Orange Detection |
+|:---:|:---:|
+| ![Gripping](3_gripping.jpg) | ![Ripe Orange](4_ripe_orange.jpg) |
+
+| Placing Orange | Returning Home |
+|:---:|:---:|
+| ![Placing Orange](5_place_orange.jpg) | ![Returning Home](6_back_to_home.jpg) |
 ## 🎯 Project Objectives
 
 - Design and develop a 4-DOF robotic arm.
