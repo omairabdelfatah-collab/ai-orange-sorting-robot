@@ -79,14 +79,19 @@ As a member of the development team, my primary focus was the robotics software 
 
 ## 🏗️ System Architecture
 
-The project brings together several engineering components:
 
-- Mechanical Structure: 4-DOF robotic arm.
-- Perception: Camera and computer vision.
-- Robotics Software: ROS 2.
-- Simulation: Gazebo.
-- Visualization: RViz.
-- Control: Robotic motion and manipulation.
+```mermaid
+flowchart TD
+    A[Camera] --> B[Image Processing - OpenCV]
+    B --> C[Orange Maturity Detection]
+    C --> D[ROS 2 Nodes]
+    D --> E[Inverse Kinematics]
+    E --> F[Robot Control]
+    F --> G[Arduino Controller]
+    G --> H[Servo Motors]
+    D --> I[Gazebo Simulation]
+    D --> J[RViz Visualization]
+```
 
 ## 👥 Team Collaboration
 
