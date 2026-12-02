@@ -35,7 +35,7 @@ The system integrates mechanical design, electronics, software development, and 
 
 **Role: Robotics Software Development – ROS 2, Simulation & Visualization**
 
-As a member of the 10-person development team, my primary focus was the robotics software and simulation side of the project.
+As a member of the development team, my primary focus was the robotics software and simulation side of the project.
 
 ### 1. Robot Description & URDF Integration
 
@@ -74,7 +74,7 @@ The project brings together several engineering components:
 
 ## 👥 Team Collaboration
 
-This was a collaborative graduation project developed by a team of 10 members.
+This was a collaborative graduation project developed by a team.
 
 The team worked across different engineering disciplines, including:
 
