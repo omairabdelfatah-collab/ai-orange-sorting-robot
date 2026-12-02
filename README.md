@@ -1,52 +1,106 @@
-
 # 🍊 AI-Based Orange Sorting Robotic Arm
 
-A 4-DOF robotic arm designed to identify and sort oranges using Artificial Intelligence and Computer Vision.
+\<p align="center">   \*\*A ROS 2-Based Robotic System for Intelligent Orange Sorting\*\* \</p>
 
 ## 📌 Project Overview
 
-This project focuses on developing an intelligent robotic sorting system capable of detecting oranges and classifying them based on visual features such as color and size.
+The AI-Based Orange Sorting Robotic Arm is a collaborative graduation project developed by a team of 10 Mechatronics and Robotics Engineering students.
 
-The robotic arm uses a camera to capture images and process visual information to determine the appropriate sorting action.
+The project aims to develop an automated robotic system capable of identifying, picking, and sorting oranges using Artificial Intelligence, Computer Vision, and robotic manipulation.
 
-## ⚙️ Technologies Used
+The system integrates mechanical design, electronics, software development, and robotic simulation into one integrated solution.
 
-- ROS 2
-- Python
-- C++
-- Computer Vision
-- Artificial Intelligence
-- SolidWorks
-- URDF
-- RViz
-- Gazebo
+## 🎯 Project Objectives
 
-## 🦾 System Components
+- Design and develop a 4-DOF robotic arm.
+- Implement an intelligent orange identification and sorting process.
+- Integrate the robotic system using ROS 2.
+- Develop a simulation environment for testing and visualization.
+- Connect the robot model with simulation and visualization tools.
 
-- 4-DOF Robotic Arm
-- Gripper Mechanism
-- Camera Module
-- AI-Based Image Processing
-- Robotic Control System
+## 🛠️ Technologies & Tools
 
-## 🔄 Project Workflow
+| Category            | Technologies      |
+| ------------------- | ----------------- |
+| Robotics Middleware | ROS 2             |
+| Programming         | Python, C++       |
+| Robot Description   | URDF              |
+| Simulation          | Gazebo            |
+| Visualization       | RViz              |
+| Robot Communication | TF, ROS 2 Topics  |
+| Robot Control       | ROS 2 Controllers |
+| Mechanical Design   | SolidWorks        |
 
-1. Camera captures images of oranges.
-2. Image processing identifies orange characteristics.
-3. AI-based classification determines the sorting category.
-4. ROS 2 handles robotic communication and control.
-5. The robotic arm picks and sorts the oranges.
+## 👨‍💻 My Role & Technical Contributions
 
-## 🖥️ Simulation
+**Role: Robotics Software Development – ROS 2, Simulation & Visualization**
 
-The robotic arm was designed using SolidWorks and integrated into ROS 2 for visualization and simulation.
+As a member of the 10-person development team, my primary focus was the robotics software and simulation side of the project.
 
-## 📷 Project Demo
+### 1. Robot Description & URDF Integration
 
-Coming soon...
+- Worked on building and configuring the robot description using URDF.
+- Integrated the robot model into the ROS 2 environment.
+- Worked on the robot's structure and link relationships.
 
-## 👨‍💻 Developed By
+### 2. Gazebo Simulation
+
+- Worked on integrating the robot model into Gazebo.
+- Configured and tested the simulation environment.
+- Troubleshot issues related to robot simulation and integration.
+
+### 3. RViz Visualization
+
+- Configured RViz for robot model visualization.
+- Worked with TF frames and robot coordinate relationships.
+- Used RViz to inspect and visualize the robot model and its structure.
+
+### 4. ROS 2 Integration & Control
+
+- Worked with ROS 2 Launch Files.
+- Worked on integrating ROS 2 Controllers.
+- Troubleshot integration issues between the robot model, simulation, and ROS 2 environment.
+
+## 🏗️ System Architecture
+
+The project brings together several engineering components:
+
+- Mechanical Structure: 4-DOF robotic arm.
+- Perception: Camera and computer vision.
+- Robotics Software: ROS 2.
+- Simulation: Gazebo.
+- Visualization: RViz.
+- Control: Robotic motion and manipulation.
+
+## 👥 Team Collaboration
+
+This was a collaborative graduation project developed by a team of 10 members.
+
+The team worked across different engineering disciplines, including:
+
+- Mechanical Design.
+- Electronics and Hardware.
+- Robotics Software.
+- Computer Vision and AI.
+- System Integration and Testing.
+
+## 🔗 Original Team Repository
+
+The complete project source code, implementation files, and additional documentation are available in the original team repository:
+
+[Sorting Robot Arm – Original Repository](https://github.com/mostafaelzeny/Sorting_Robot_Arm)
+
+This page documents my individual technical contributions to the collaborative project.
+
+## 👨‍🎓 About Me
 
 **Omayer Abdelfattah**
 
 Mechatronics & Robotics Engineer
+Robotics Software Development | ROS 2 | Python | C++
+
+Interested in autonomous robotic systems, robot simulation, navigation, and intelligent robotic applications.
+
+---
+
+*This project was developed collaboratively as part of our graduation project.*
