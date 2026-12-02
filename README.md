@@ -1,6 +1,8 @@
 # 🍊 AI-Based Orange Sorting Robotic Arm
 
-\<p align="center">   \*\*A ROS 2-Based Robotic System for Intelligent Orange Sorting\*\* \</p>
+<p align="center">
+  <strong>A ROS 2-Based Robotic System for Intelligent Orange Sorting</strong>
+</p>
 
 ## 📌 Project Overview
 
